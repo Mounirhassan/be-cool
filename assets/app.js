@@ -32,9 +32,10 @@
         '<span class="go">↗</span>' +
       '</a>' +
       '<a class="card-title" href="' + esc(url) + '" target="_blank" rel="noopener">' + esc(d.title) + '</a>' +
-      '<div class="card-meta">' + chip(d) +
-        '<span>' + esc(d.niche) + '</span><span class="sep">·</span><span>' + priceLabel(d) + '</span>' +
-        '<a class="details" href="' + root + 'design/' + esc(d.slug) + '.html">Details</a>' +
+      '<div class="card-meta">' +
+        '<span class="m-left">' + chip(d) + '<span class="niche">' + esc(d.niche) + '</span></span>' +
+        '<span class="m-right">' + priceLabel(d) +
+          '<a class="details" href="' + root + 'design/' + esc(d.slug) + '.html">Details</a></span>' +
       '</div>' +
     '</article>';
   }
@@ -71,7 +72,8 @@
     document.querySelectorAll("[data-nichecount]").forEach(function (el) { el.textContent = Object.keys(niches).length; });
     document.querySelectorAll("[data-niches]").forEach(function (el) {
       var html = '<a class="pill' + (state.niche ? "" : " on") + '" href="' + root + 'shop/">All</a>';
-      Object.keys(niches).sort().forEach(function (n) {
+      var names = Object.keys(niches).sort(function (a, b) { return niches[b] - niches[a] || a.localeCompare(b); });
+      names.slice(0, 8).sort().forEach(function (n) {
         html += '<a class="pill' + (state.niche === labels[n] ? " on" : "") + '" href="' + root + 'shop/?n=' + labels[n] + '">' +
           esc(n) + '<span class="count">' + niches[n] + '</span></a>';
       });
@@ -79,7 +81,8 @@
     });
     document.querySelectorAll("[data-sidelist]").forEach(function (el) {
       var html = '<li><a class="' + (state.niche ? "" : "on") + '" href="' + root + 'shop/">All designs <span class="n">' + total + '</span></a></li>';
-      Object.keys(niches).sort().forEach(function (n) {
+      var names = Object.keys(niches).sort(function (a, b) { return niches[b] - niches[a] || a.localeCompare(b); });
+      names.slice(0, 8).sort().forEach(function (n) {
         html += '<li><a class="' + (state.niche === labels[n] ? "on" : "") + '" href="' + root + 'shop/?n=' + labels[n] + '">' +
           esc(n) + ' <span class="n">' + niches[n] + '</span></a></li>';
       });
