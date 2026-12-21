@@ -1,0 +1,209 @@
+{
+  "updated": "2026-12-21",
+  "designs": [
+    {
+      "slug": "i-have-a-wax-problem",
+      "title": "I Have A Wax Problem",
+      "niche": "Candle making",
+      "niche_slug": "candle-making",
+      "collection": "type",
+      "image": "assets/img/i-have-a-wax-problem.jpg",
+      "price_from": "17.99",
+      "currency": "USD",
+      "links": {
+        "redbubble": "https://www.redbubble.com/shop/ap/187041341",
+        "spreadshop": null
+      },
+      "hook": "The kitchen smells like a bakery, and there is nothing in the oven.",
+      "artwork": "A slab-serif print in deep burgundy and antique gold.",
+      "added": "2026-12-21"
+    },
+    {
+      "slug": "everything-is-a-filament-problem",
+      "title": "Everything Is A Filament Problem",
+      "niche": "3D printing",
+      "niche_slug": "3d-printing",
+      "collection": "type",
+      "image": "assets/img/everything-is-a-filament-problem.jpg",
+      "price_from": "17.99",
+      "currency": "USD",
+      "links": {
+        "redbubble": "https://www.redbubble.com/shop/ap/187041322",
+        "spreadshop": null
+      },
+      "hook": "Bed level, nozzle hot, and still it strings.",
+      "artwork": "A slab-serif print in deep burgundy and antique gold.",
+      "added": "2026-12-21"
+    },
+    {
+      "slug": "gravity-is-a-suggestion",
+      "title": "Gravity Is A Suggestion",
+      "niche": "Rock climbing",
+      "niche_slug": "rock-climbing",
+      "collection": "type",
+      "image": "assets/img/gravity-is-a-suggestion.jpg",
+      "price_from": "17.99",
+      "currency": "USD",
+      "links": {
+        "redbubble": "https://www.redbubble.com/shop/ap/187041304",
+        "spreadshop": null
+      },
+      "hook": "The wall is honest, the floor is optional.",
+      "artwork": "A slab-serif print in deep burgundy and antique gold.",
+      "added": "2026-12-21"
+    },
+    {
+      "slug": "nothing-sounds-better-than-a-crackle",
+      "title": "Nothing Sounds Better Than A Crackle",
+      "niche": "Vinyl records",
+      "niche_slug": "vinyl-records",
+      "collection": "type",
+      "image": "assets/img/nothing-sounds-better-than-a-crackle.jpg",
+      "price_from": "17.99",
+      "currency": "USD",
+      "links": {
+        "redbubble": "https://www.redbubble.com/shop/ap/187041292",
+        "spreadshop": null
+      },
+      "hook": "Digital is clean, and clean is the problem.",
+      "artwork": "A slab-serif print in deep burgundy and antique gold.",
+      "added": "2026-12-21"
+    },
+    {
+      "slug": "one-more-pen-wont-hurt",
+      "title": "One More Pen Won't Hurt",
+      "niche": "Fountain pens",
+      "niche_slug": "fountain-pens",
+      "collection": "type",
+      "image": "assets/img/one-more-pen-wont-hurt.jpg",
+      "price_from": "17.99",
+      "currency": "USD",
+      "links": {
+        "redbubble": "https://www.redbubble.com/shop/ap/187041277",
+        "spreadshop": null
+      },
+      "hook": "Nobody needs a ninth fountain pen, and yet.",
+      "artwork": "A slab-serif print in deep burgundy and antique gold.",
+      "added": "2026-12-21"
+    },
+    {
+      "slug": "everything-i-make-starts-as-mud",
+      "title": "Everything I Make Starts As Mud",
+      "niche": "Pottery",
+      "niche_slug": "pottery",
+      "collection": "type",
+      "image": "assets/img/everything-i-make-starts-as-mud.jpg",
+      "price_from": "17.99",
+      "currency": "USD",
+      "links": {
+        "redbubble": "https://www.redbubble.com/shop/ap/187041261",
+        "spreadshop": null
+      },
+      "hook": "Every piece starts as a lump of mud and a great deal of hope.",
+      "artwork": "A slab-serif print in deep burgundy and antique gold.",
+      "added": "2026-12-21"
+    },
+    {
+      "slug": "two-wheels-and-nowhere-to-be",
+      "title": "Two Wheels And Nowhere To Be",
+      "niche": "Cycling",
+      "niche_slug": "cycling",
+      "collection": "illustration",
+      "image": "assets/img/two-wheels-and-nowhere-to-be.jpg",
+      "price_from": "17.99",
+      "currency": "USD",
+      "links": {
+        "redbubble": "https://www.redbubble.com/shop/ap/187042277",
+        "spreadshop": null
+      },
+      "hook": "No destination, no time to beat, just the hill and the way down.",
+      "artwork": "A vintage screen-print of a cyclist on a winding road through the hills.",
+      "added": "2026-12-21"
+    },
+    {
+      "slug": "patience-is-my-bait",
+      "title": "Patience Is My Bait",
+      "niche": "Fishing",
+      "niche_slug": "fishing",
+      "collection": "illustration",
+      "image": "assets/img/patience-is-my-bait.jpg",
+      "price_from": "17.99",
+      "currency": "USD",
+      "links": {
+        "redbubble": "https://www.redbubble.com/shop/ap/187042239",
+        "spreadshop": null
+      },
+      "hook": "Six hours, one bite, and a story that lasts all winter.",
+      "artwork": "A vintage screen-print of a bass breaking the surface after a lure.",
+      "added": "2026-12-21"
+    },
+    {
+      "slug": "keeper-of-the-bees",
+      "title": "Keeper Of The Bees",
+      "niche": "Beekeeping",
+      "niche_slug": "beekeeping",
+      "collection": "illustration",
+      "image": "assets/img/keeper-of-the-bees.jpg",
+      "price_from": "17.99",
+      "currency": "USD",
+      "links": {
+        "redbubble": "https://www.redbubble.com/shop/ap/187042207",
+        "spreadshop": null
+      },
+      "hook": "Calm hands, a good smoker, and forty thousand colleagues who do not take instruction.",
+      "artwork": "A vintage screen-print of a veiled beekeeper beside a hive.",
+      "added": "2026-12-21"
+    },
+    {
+      "slug": "the-long-way-is-the-right-way",
+      "title": "The Long Way Is The Right Way",
+      "niche": "Hiking",
+      "niche_slug": "hiking",
+      "collection": "illustration",
+      "image": "assets/img/the-long-way-is-the-right-way.jpg",
+      "price_from": "17.99",
+      "currency": "USD",
+      "links": {
+        "redbubble": "https://www.redbubble.com/shop/ap/187042257",
+        "spreadshop": null
+      },
+      "hook": "The shortcut is a lie and everyone on the trail knows it.",
+      "artwork": "A vintage screen-print of layered ridges and a hiker with a stick.",
+      "added": "2026-12-21"
+    },
+    {
+      "slug": "home-is-where-the-tent-is",
+      "title": "Home Is Where The Tent Is",
+      "niche": "Camping",
+      "niche_slug": "camping",
+      "collection": "illustration",
+      "image": "assets/img/home-is-where-the-tent-is.jpg",
+      "price_from": "17.99",
+      "currency": "USD",
+      "links": {
+        "redbubble": "https://www.redbubble.com/shop/ap/187042166",
+        "spreadshop": null
+      },
+      "hook": "Two poles, one kettle on the fire, and the best night's sleep of the month.",
+      "artwork": "A vintage screen-print of a tent and a campfire under the pines.",
+      "added": "2026-12-21"
+    },
+    {
+      "slug": "just-one-more-galaxy",
+      "title": "Just One More Galaxy",
+      "niche": "Astronomy",
+      "niche_slug": "astronomy",
+      "collection": "illustration",
+      "image": "assets/img/just-one-more-galaxy.jpg",
+      "price_from": "17.99",
+      "currency": "USD",
+      "links": {
+        "redbubble": "https://www.redbubble.com/shop/ap/187042156",
+        "spreadshop": null
+      },
+      "hook": "One more look, then bed, and then one more after that.",
+      "artwork": "A vintage screen-print of a telescope on a hilltop under a sky full of stars.",
+      "added": "2026-12-21"
+    }
+  ]
+}
