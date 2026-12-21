@@ -34,7 +34,7 @@
       '<a class="card-title" href="' + esc(url) + '" target="_blank" rel="noopener">' + esc(d.title) + '</a>' +
       '<div class="card-meta">' +
         '<span class="m-left">' + chip(d) + '<span class="niche">' + esc(d.niche) + '</span></span>' +
-        '<span class="m-right">' + priceLabel(d) +
+        '<span class="m-right">' +
           '<a class="details" href="' + root + 'design/' + esc(d.slug) + '.html">Details</a></span>' +
       '</div>' +
     '</article>';
